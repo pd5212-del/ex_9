@@ -1,0 +1,22 @@
+  177  mkdir przykładowe_dane2.txt
+  178  cd przykładowe_dane2.txt
+  179  echo -e "Ala\nKot\nPies\nAla|nPies|nZebra|nZebra|n" > przykładowe_dane2.txt
+  180  sort przykładowe_dane2.txt ; mkdir posortowane_dane.txt && > [psprtpwame_dane.txt
+  181  cd psprtpwame_dane.txt
+  182  sort przykładowe_dane2.txt ; mkdir posortowane_dane.txt && > posortowane_dane.txt
+  183  mv [psprtpwame_dane.txt posortowane_dane.txt
+  184  uniq posortowane_dane.txt
+  185  cd posortowane_dane.txt
+  186  uniq przyykładowe_dane2.txt
+  187  cd ..
+  188  mv przykładowe_dane2.txt posortowane_dane.txt
+  189  cd posortowane_dane2
+  190  cd posortowane_dane
+  191  cd posortowane_dane.txt
+  192  mv przykładowe_dane2.txt posortowane_dane.txt
+  193  mv posortowane_dane.txt //home/kacper/przykładowe_dane2.txt
+  194  mv posortowane_dane.txt /home/kacper/przykładowe_dane2.txt
+  195  mv posortowane_dane.txt /home/kacper
+  196  cd ..
+  197  uniq posortowane_dane.txt
+  198  history
